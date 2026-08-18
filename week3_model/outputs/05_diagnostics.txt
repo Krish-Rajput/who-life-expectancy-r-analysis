@@ -1,0 +1,44 @@
+============================================================
+SECTION 6. DIAGNOSTICS FOR M3 (training fit)
+============================================================
+
+VIF (numeric block of M3):
+         variable R2_others  VIF
+        schooling    0.5279 2.12
+          log_gdp    0.4884 1.95
+  adult_mortality    0.4837 1.94
+         hiv_aids    0.3758 1.60
+ status_developed    0.3397 1.51
+           year_c    0.0854 1.09
+
+Breusch–Pagan (e^2 ~ fitted):  LM = 46.46  p = 9.36e-12
+Shapiro–Wilk on 2,000 residual draws:
+
+	Shapiro-Wilk normality test
+
+data:  sample(residuals(m3), 2000)
+W = 0.99031, p-value = 2.626e-10
+
+
+Residual summary:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+-22.90384  -2.19867  -0.05094   0.00000   2.39595  15.57989 
+Residual SD (sigma): 3.899884
+
+Highest Cook's distances:
+  idx       cook                country year
+  715 0.06026723                  Haiti 2010
+ 1170 0.02300392             Montenegro 2001
+ 1171 0.02288401             Montenegro 2002
+  177 0.02071106 Bosnia and Herzegovina 2000
+ 1172 0.01494503             Montenegro 2003
+ 1169 0.01442473             Montenegro 2000
+   54 0.01343056    Antigua and Barbuda 2005
+   53 0.01302548    Antigua and Barbuda 2004
+
+Rule of thumb 4/n = 0.00197
+N exceeding 4/n: 113
+
+H4  Partial t-test of status_developed in M3
+    Estimate   Std. Error      t value     Pr(>|t|) 
+1.2468060309 0.3241091835 3.8468704203 0.0001233465 

@@ -1,0 +1,94 @@
+============================================================
+SECTION 3. COMPLETENESS, DUPLICATES, PANEL STRUCTURE
+============================================================
+
+Exact duplicate rows          : 0
+Duplicate country-year keys   : 0
+Distinct countries            : 193
+Expected balanced panel size  : 193 x 16 = 3088
+Observed rows                 : 2938
+Shortfall                     : 150
+
+--- Year-coverage distribution ---
+
+  1  16 
+ 10 183 
+
+Countries with fewer than 16 years:
+               country n_years
+          Cook Islands       1
+              Dominica       1
+      Marshall Islands       1
+                Monaco       1
+                 Nauru       1
+                  Niue       1
+                 Palau       1
+ Saint Kitts and Nevis       1
+            San Marino       1
+                Tuvalu       1
+
+--- Missingness ranked ---
+               variable n_missing pct_missing n_complete      type
+             population       652       22.19       2286   numeric
+            hepatitis_b       553       18.82       2385   integer
+                    gdp       448       15.25       2490   numeric
+      total_expenditure       226        7.69       2712   numeric
+                alcohol       194        6.60       2744   numeric
+     income_composition       167        5.68       2771   numeric
+              schooling       163        5.55       2775   numeric
+                    bmi        34        1.16       2904   numeric
+          thinness_1_19        34        1.16       2904   numeric
+           thinness_5_9        34        1.16       2904   numeric
+                  polio        19        0.65       2919   integer
+             diphtheria        19        0.65       2919   integer
+        life_expectancy        10        0.34       2928   numeric
+        adult_mortality        10        0.34       2928   integer
+                country         0        0.00       2938 character
+                   year         0        0.00       2938   integer
+                 status         0        0.00       2938    factor
+          infant_deaths         0        0.00       2938   integer
+ percentage_expenditure         0        0.00       2938   numeric
+                measles         0        0.00       2938   integer
+      under_five_deaths         0        0.00       2938   integer
+               hiv_aids         0        0.00       2938   numeric
+
+Total missing cells : 2563  (3.97% of the matrix)
+Complete-case rows  : 1649  (56.1%)
+
+--- Rows with missing life_expectancy (outcome) ---
+               country year     status life_expectancy adult_mortality
+          Cook Islands 2013 Developing              NA              NA
+              Dominica 2013 Developing              NA              NA
+      Marshall Islands 2013 Developing              NA              NA
+                Monaco 2013 Developing              NA              NA
+                 Nauru 2013 Developing              NA              NA
+                  Niue 2013 Developing              NA              NA
+                 Palau 2013 Developing              NA              NA
+ Saint Kitts and Nevis 2013 Developing              NA              NA
+            San Marino 2013 Developing              NA              NA
+                Tuvalu 2013 Developing              NA              NA
+ population       gdp
+         NA        NA
+         NA  722.7567
+         NA 3617.7524
+         NA        NA
+         NA  136.1832
+         NA        NA
+        292 1932.1224
+         NA        NA
+         NA        NA
+       1819 3542.1359
+
+These 10 rows belong to 10 micro-states / territories that have NO
+life-expectancy record in any year. They cannot contribute to an
+outcome-oriented analysis and will be removed.
+
+--- Countries with a variable entirely unobserved ---
+           variable n_countries
+            alcohol           2
+                gdp          30
+        hepatitis_b           9
+ income_composition          17
+         population          48
+          schooling          13
+  total_expenditure           2

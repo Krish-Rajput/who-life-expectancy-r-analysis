@@ -1,0 +1,22 @@
+# Treat Word reports as binary
+*.docx binary
+*.doc  binary
+
+# Keep line endings consistent for source
+*.R     text eol=lf
+*.py    text eol=lf
+*.sh    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.csv   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# Language stats: this is an R + Python analysis repo
+*.R     linguist-detectable=true
+*.py    linguist-detectable=true
+*.docx  linguist-vendored=true
+*.csv   linguist-vendored=true
+*.jpg   linguist-vendored=true
+*.jpeg  linguist-vendored=true
+*.png   linguist-vendored=true

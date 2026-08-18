@@ -1,0 +1,42 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+*.Rproj.user
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.python-version
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local / sandbox leftovers
+.arena/
+.cache/
+.npm/
+.netrc
+.git-credentials
+
+# Transient
+*.tmp
+*.bak
+*.log

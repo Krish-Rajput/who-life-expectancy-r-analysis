@@ -1,0 +1,176 @@
+============================================================
+SECTION 1. PRE-SPECIFIED HYPOTHESIS TESTS
+============================================================
+
+H1  Welch two-sample t-test
+    H0: mean LE(Developing) = mean LE(Developed)
+
+	Welch Two Sample t-test
+
+data:  life_expectancy by status
+t = -47.868, df = 1807, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group Developing and group Developed is not equal to 0
+95 percent confidence interval:
+ -12.58159 -11.59118
+sample estimates:
+mean in group Developing  mean in group Developed 
+                67.11147                 79.19785 
+
+
+H1-var  F test of equal variances
+
+	F test to compare two variances
+
+data:  life_expectancy by status
+F = 5.249, num df = 2415, denom df = 511, p-value < 2.2e-16
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+ 4.571994 5.990196
+sample estimates:
+ratio of variances 
+          5.249035 
+
+
+H1-np  Wilcoxon rank-sum (robustness)
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  life_expectancy by status
+W = 105471, p-value < 2.2e-16
+alternative hypothesis: true location shift is not equal to 0
+
+
+H2  One-way ANOVA: life_expectancy ~ region
+              Df Sum Sq Mean Sq F value Pr(>F)    
+region         5 149202   29840   749.8 <2e-16 ***
+Residuals   2922 116288      40                   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+H2-np  Kruskal–Wallis
+
+	Kruskal-Wallis rank sum test
+
+data:  life_expectancy by region
+Kruskal-Wallis chi-squared = 1515.5, df = 5, p-value < 2.2e-16
+
+
+H2-Tukey  pairwise (selected rows with p adj < 0.05)
+      diff        lwr        upr        p adj
+ 12.775132 11.4263239 14.1239406 0.000000e+00
+  9.977454  8.4291727 11.5257347 0.000000e+00
+ 13.447454 12.3099436 14.5849638 0.000000e+00
+ 14.873495 13.8797790 15.8672118 0.000000e+00
+ 17.537704 16.6550477 18.4203597 0.000000e+00
+ -2.797679 -4.6597584 -0.9355988 2.730013e-04
+  2.098363  0.6639157  3.5328105 4.462831e-04
+  4.762571  3.4027006  6.1224422 0.000000e+00
+  3.470000  1.7547780  5.1852220 1.300996e-07
+  4.896042  3.2726103  6.5194731 0.000000e+00
+  7.560250  6.0023223  9.1181777 0.000000e+00
+  1.426042  0.1881868  2.6638965 1.318657e-02
+  4.090250  2.9396441  5.2408559 0.000000e+00
+  2.664208  1.6555275  3.6728891 0.000000e+00
+                                  pair
+          Eastern Mediterranean-Africa
+                South-East Asia-Africa
+                Western Pacific-Africa
+                       Americas-Africa
+                         Europe-Africa
+ South-East Asia-Eastern Mediterranean
+        Americas-Eastern Mediterranean
+          Europe-Eastern Mediterranean
+       Western Pacific-South-East Asia
+              Americas-South-East Asia
+                Europe-South-East Asia
+              Americas-Western Pacific
+                Europe-Western Pacific
+                       Europe-Americas
+
+H3  Association tests with life expectancy
+--- Pearson, schooling ---
+
+	Pearson's product-moment correlation
+
+data:  dfm$life_expectancy and dfm$schooling
+t = 58.083, df = 2926, p-value < 2.2e-16
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.7145161 0.7481896
+sample estimates:
+      cor 
+0.7317991 
+
+--- Spearman, schooling ---
+
+	Spearman's rank correlation rho
+
+data:  dfm$life_expectancy and dfm$schooling
+S = 829687764, p-value < 2.2e-16
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.8016863 
+
+--- Pearson, log_gdp ---
+
+	Pearson's product-moment correlation
+
+data:  dfm$life_expectancy and dfm$log_gdp
+t = 49.251, df = 2926, p-value < 2.2e-16
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.6529406 0.6925748
+sample estimates:
+     cor 
+0.673241 
+
+--- Pearson, hiv_aids ---
+
+	Pearson's product-moment correlation
+
+data:  dfm$life_expectancy and dfm$hiv_aids
+t = -36.236, df = 2926, p-value < 2.2e-16
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ -0.5810655 -0.5310384
+sample estimates:
+       cor 
+-0.5565563 
+
+--- Pearson, adult_mortality ---
+
+	Pearson's product-moment correlation
+
+data:  dfm$life_expectancy and dfm$adult_mortality
+t = -52.485, df = 2926, p-value < 2.2e-16
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ -0.7145586 -0.6772181
+sample estimates:
+       cor 
+-0.6963593 
+
+
+Normality of the raw outcome (Shapiro–Wilk)
+Full-sample subsample n=2000:
+
+	Shapiro-Wilk normality test
+
+data:  sample(dfm$life_expectancy, 2000)
+W = 0.95485, p-value < 2.2e-16
+
+Developed subsample:
+
+	Shapiro-Wilk normality test
+
+data:  sample(dfm$life_expectancy[dfm$status == "Developed"], min(500, sum(dfm$status == "Developed")))
+W = 0.98423, p-value = 3.025e-05
+
+Developing subsample n=2000:
+
+	Shapiro-Wilk normality test
+
+data:  sample(dfm$life_expectancy[dfm$status == "Developing"], 2000)
+W = 0.94437, p-value < 2.2e-16
+

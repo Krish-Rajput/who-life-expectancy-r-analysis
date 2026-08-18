@@ -1,0 +1,58 @@
+============================================================
+SECTION 7. OUTLIER DETECTION AND TREATMENT
+============================================================
+
+Tukey IQR (k = 1.5) and |z| > 3 counts on the imputed analysis sample:
+
+               variable       iqr_low     iqr_high n_iqr pct_iqr n_z3 pct_z3
+        life_expectancy  4.420000e+01 9.460000e+01    10    0.34    2   0.07
+        adult_mortality -1.570000e+02 4.590000e+02    82    2.80   40   1.37
+          infant_deaths -3.300000e+01 5.500000e+01   315   10.76   37   1.26
+                alcohol -9.706250e+00 1.798375e+01     0    0.00    3   0.10
+ percentage_expenditure -6.517866e+02 1.099255e+03   388   13.25   84   2.87
+            hepatitis_b  2.600000e+01 1.380000e+02   311   10.62    0   0.00
+                measles -5.433750e+02 9.056250e+02   542   18.51   48   1.64
+                    bmi -3.565000e+01 1.111500e+02     0    0.00    0   0.00
+      under_five_deaths -4.200000e+01 7.000000e+01   394   13.46   34   1.16
+                  polio  4.700000e+01 1.270000e+02   259    8.85  177   6.05
+      total_expenditure -5.550000e-01 1.228500e+01    33    1.13   26   0.89
+             diphtheria  4.950000e+01 1.255000e+02   303   10.35  175   5.98
+               hiv_aids -9.500000e-01 1.850000e+00   542   18.51   68   2.32
+                    gdp -6.793278e+03 1.280122e+04   459   15.68   91   3.11
+             population -5.843864e+06 1.085476e+07   452   15.44   24   0.82
+          thinness_1_19 -6.650000e+00 1.535000e+01   100    3.42   54   1.84
+           thinness_5_9 -6.800000e+00 1.560000e+01    99    3.38   57   1.95
+     income_composition  8.962500e-02 1.194625e+00   130    4.44  130   4.44
+              schooling  4.300000e+00 2.030000e+01    59    2.02   26   0.89
+   skew
+ -0.638
+  1.173
+  9.761
+  0.608
+  4.639
+ -1.481
+  9.416
+ -0.226
+  9.470
+ -2.064
+  0.595
+ -2.037
+  5.381
+  3.455
+ 17.924
+  1.720
+  1.786
+ -1.171
+ -0.601
+
+Winsorized at the 1st/99th percentile:
+  bmi, alcohol, total_expenditure, thinness_1_19, thinness_5_9, income_composition
+
+Not winsorized (domain rationale): infant_deaths, under_five_deaths,
+measles, population, gdp, percentage_expenditure, life_expectancy,
+adult_mortality, hiv_aids, schooling, immunization coverages.
+
+Additional spike repair on population and GDP: a within-country point
+whose log-value differs from BOTH neighbours by more than log(5) is
+replaced by the country median. This targets the known unit-mixing bug
+without flattening genuine growth.

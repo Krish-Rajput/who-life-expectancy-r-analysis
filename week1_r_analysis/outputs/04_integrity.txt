@@ -1,0 +1,42 @@
+============================================================
+SECTION 4. DATA INTEGRITY / DOMAIN CHECKS
+============================================================
+
+infant_deaths > under_five_deaths : 0
+Polio outside [0, 100]            : 0
+Hepatitis B outside [0, 100]      : 0
+Diphtheria outside [0, 100]       : 0
+BMI outside [10, 80]              : 287
+Life expectancy outside [30, 90]  : 0
+Schooling outside [0, 25]         : 0
+Income composition outside [0, 1] : 0
+Negative alcohol                  : 0
+Non-positive population           : 0
+Non-positive GDP                  : 0
+
+Population year-to-year jumps (>5x or <0.2x): 1256
+GDP year-to-year jumps (>8x or <0.125x)     : 781
+
+These jumps are a documented quality defect of the public extract:
+population and GDP were merged from UN sources with inconsistent units
+and truncated values (e.g. Afghanistan 2015 = 33.7M vs 2014 = 327,582).
+They are NOT true demographic shocks. Treatment is described in Section 6.
+
+Immunization values in (0, 10) — possible truncated percentages:
+  n rows = 357
+     country year polio diphtheria hepatitis_b
+ Afghanistan 2015     6         65          65
+ Afghanistan 2004     5          5          67
+     Algeria 2007    95         95           9
+     Algeria 2006    95         95           8
+      Angola 2015     7         64          64
+      Angola 2009    63          6          61
+      Angola 2004     4          4          NA
+      Angola 2003     4          4          NA
+      Angola 2000     3         28          NA
+   Argentina 2008    94         93           9
+     Armenia 2007     9         88          85
+     Armenia 2005    92          9          91
+
+Decision: leave immunization values as published. Recoding 6 -> 60 would
+be speculative without the original WHO microdata. We flag them instead.

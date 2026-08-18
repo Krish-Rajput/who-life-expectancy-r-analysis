@@ -1,0 +1,22 @@
+============================================================
+SECTION 2. COUNTRY-STRATIFIED HOLD-OUT
+============================================================
+
+Why not a random row split?
+  Each country contributes 16 years. A random 70/30 row split would put
+  the same country on both sides and leak national identity into the test
+  score. We therefore hold out entire countries, stratified by status.
+
+Training countries : 127  (22 developed)
+Test countries     : 56  (10 developed)
+Training rows      : 2032
+Test rows          : 896
+
+Test-country region mix:
+
+               Africa Eastern Mediterranean       South-East Asia 
+                   18                     4                     5 
+      Western Pacific              Americas                Europe 
+                    3                    12                    14 
+
+Train mean LE: 69.296   Test mean LE: 69.065 

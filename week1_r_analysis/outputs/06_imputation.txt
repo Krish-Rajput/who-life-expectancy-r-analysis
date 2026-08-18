@@ -1,0 +1,39 @@
+============================================================
+SECTION 6. MISSING-VALUE TREATMENT
+============================================================
+
+Step A — drop rows with missing outcome
+  rows before : 2938
+  rows dropped: 10
+  rows after  : 2928
+
+Step B — within-country linear interpolation (approx, rule = 2)
+  Remaining NAs after interpolation:
+           alcohol        hepatitis_b                bmi  total_expenditure 
+                16                144                 32                 32 
+               gdp         population      thinness_1_19       thinness_5_9 
+               400                640                 32                 32 
+income_composition          schooling 
+               160                160 
+
+Step C — status-specific median for never-observed country series
+  Remaining NAs after status median:
+named numeric(0)
+
+Step D — global median safety net applied where needed.
+Step E — binary missingness flags retained for population, hepatitis_b, GDP.
+
+Flag prevalences (analysis sample):
+  flag_pop_missing : 0.2199454
+  flag_hep_missing : 0.1888661
+  flag_gdp_missing : 0.1512978
+
+Missing cells among numeric analysis columns after treatment: 0
+
+Justification (MAR / panel structure):
+  Alcohol is systematically missing in 2015 (reporting lag) — interpolation
+  from 2014 is more credible than a global mean. Hepatitis B and GDP are
+  missing in clusters of poorer statistical systems; conditioning on
+  development status is a transparent MAR assumption. Complete-case
+  analysis would discard ~44% of rows and bias the sample toward countries
+  with stronger vital-registration systems.

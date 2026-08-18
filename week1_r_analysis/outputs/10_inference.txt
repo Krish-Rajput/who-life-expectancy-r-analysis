@@ -1,0 +1,101 @@
+============================================================
+SECTION 10. PRELIMINARY INFERENCE
+============================================================
+
+--- Welch two-sample t-test: life_expectancy ~ status ---
+
+	Welch Two Sample t-test
+
+data:  life_expectancy by status
+t = -47.868, df = 1807, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group Developing and group Developed is not equal to 0
+95 percent confidence interval:
+ -12.58159 -11.59118
+sample estimates:
+mean in group Developing  mean in group Developed 
+                67.11147                 79.19785 
+
+
+--- Welch t-test: schooling ~ status ---
+
+	Welch Two Sample t-test
+
+data:  schooling by status
+t = -47.952, df = 1291, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group Developing and group Developed is not equal to 0
+95 percent confidence interval:
+ -4.782018 -4.406116
+sample estimates:
+mean in group Developing  mean in group Developed 
+                11.24714                 15.84121 
+
+
+--- Welch t-test: adult_mortality ~ status ---
+
+	Welch Two Sample t-test
+
+data:  adult_mortality by status
+t = 30.745, df = 2174.9, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group Developing and group Developed is not equal to 0
+95 percent confidence interval:
+  96.56836 109.72693
+sample estimates:
+mean in group Developing  mean in group Developed 
+               182.83320                 79.68555 
+
+
+--- Variance ratio test (life expectancy by status) ---
+
+	F test to compare two variances
+
+data:  life_expectancy by status
+F = 5.249, num df = 2415, denom df = 511, p-value < 2.2e-16
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+ 4.571994 5.990196
+sample estimates:
+ratio of variances 
+          5.249035 
+
+
+--- Shapiro-Wilk on a n = 2,000 subsample of life expectancy ---
+
+	Shapiro-Wilk normality test
+
+data:  sample(df$life_expectancy, 2000)
+W = 0.95601, p-value < 2.2e-16
+
+
+--- OLS: life_expectancy ~ schooling + log_gdp + adult_mortality +
+          hiv_aids + bmi + status_developed + year_c ---
+
+Call:
+lm(formula = life_expectancy ~ schooling + log_gdp + adult_mortality + 
+    hiv_aids + bmi + status_developed + year_c, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-21.3805  -2.3351   0.1367   2.4811  17.0470 
+
+Coefficients:
+                   Estimate Std. Error t value Pr(>|t|)    
+(Intercept)      50.1130179  0.5618453  89.194  < 2e-16 ***
+schooling         0.9831126  0.0370198  26.556  < 2e-16 ***
+log_gdp           1.2131743  0.0729411  16.632  < 2e-16 ***
+adult_mortality  -0.0200074  0.0008434 -23.724  < 2e-16 ***
+hiv_aids         -0.5065550  0.0185901 -27.249  < 2e-16 ***
+bmi               0.0492044  0.0049765   9.887  < 2e-16 ***
+status_developed  0.9606927  0.2603964   3.689 0.000229 ***
+year_c            0.0173516  0.0179429   0.967 0.333603    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 4.311 on 2920 degrees of freedom
+Multiple R-squared:  0.7956,	Adjusted R-squared:  0.7951 
+F-statistic:  1623 on 7 and 2920 DF,  p-value: < 2.2e-16
+
+
+Note: this OLS is an interpretive device, not a causal model.
+Country-level clustering, reverse causality (health -> GDP) and
+omitted regional effects are all present. Coefficients describe
+conditional associations in the cleaned 2000-2015 panel.

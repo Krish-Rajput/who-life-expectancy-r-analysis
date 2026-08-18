@@ -1,0 +1,223 @@
+============================================================
+SECTION 1. RAW DATA INSPECTION
+============================================================
+
+File : Life_Expectancy_Data.csv
+Source: WHO Global Health Observatory + United Nations
+Public listing: https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who
+
+Dimensions (rows x columns): 2938 x 22
+Memory size (MB): 0.418
+
+--- Column names as imported (note irregular spacing) ---
+   index                              name
+1      1                         [Country]
+2      2                            [Year]
+3      3                          [Status]
+4      4                 [Life expectancy]
+5      5                 [Adult Mortality]
+6      6                   [infant deaths]
+7      7                         [Alcohol]
+8      8          [percentage expenditure]
+9      9                     [Hepatitis B]
+10    10                         [Measles]
+11    11                             [BMI]
+12    12               [under-five deaths]
+13    13                           [Polio]
+14    14               [Total expenditure]
+15    15                      [Diphtheria]
+16    16                        [HIV/AIDS]
+17    17                             [GDP]
+18    18                      [Population]
+19    19            [thinness  1-19 years]
+20    20              [thinness 5-9 years]
+21    21 [Income composition of resources]
+22    22                       [Schooling]
+
+--- str() ---
+'data.frame':	2938 obs. of  22 variables:
+ $ Country                        : chr  "Afghanistan" "Afghanistan" "Afghanistan" "Afghanistan" ...
+ $ Year                           : int  2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 ...
+ $ Status                         : chr  "Developing" "Developing" "Developing" "Developing" ...
+ $ Life expectancy                : num  65 59.9 59.9 59.5 59.2 58.8 58.6 58.1 57.5 57.3 ...
+ $ Adult Mortality                : int  263 271 268 272 275 279 281 287 295 295 ...
+ $ infant deaths                  : int  62 64 66 69 71 74 77 80 82 84 ...
+ $ Alcohol                        : num  0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.03 0.02 0.03 ...
+ $ percentage expenditure         : num  71.3 73.5 73.2 78.2 7.1 ...
+ $ Hepatitis B                    : int  65 62 64 67 68 66 63 64 63 64 ...
+ $ Measles                        : int  1154 492 430 2787 3013 1989 2861 1599 1141 1990 ...
+ $ BMI                            : num  19.1 18.6 18.1 17.6 17.2 16.7 16.2 15.7 15.2 14.7 ...
+ $ under-five deaths              : int  83 86 89 93 97 102 106 110 113 116 ...
+ $ Polio                          : int  6 58 62 67 68 66 63 64 63 58 ...
+ $ Total expenditure              : num  8.16 8.18 8.13 8.52 7.87 9.2 9.42 8.33 6.73 7.43 ...
+ $ Diphtheria                     : int  65 62 64 67 68 66 63 64 63 58 ...
+ $ HIV/AIDS                       : num  0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 ...
+ $ GDP                            : num  584.3 612.7 631.7 670 63.5 ...
+ $ Population                     : num  33736494 327582 31731688 3696958 2978599 ...
+ $ thinness  1-19 years           : num  17.2 17.5 17.7 17.9 18.2 18.4 18.6 18.8 19 19.2 ...
+ $ thinness 5-9 years             : num  17.3 17.5 17.7 18 18.2 18.4 18.7 18.9 19.1 19.3 ...
+ $ Income composition of resources: num  0.479 0.476 0.47 0.463 0.454 0.448 0.434 0.433 0.415 0.405 ...
+ $ Schooling                      : num  10.1 10 9.9 9.8 9.5 9.2 8.9 8.7 8.4 8.1 ...
+
+--- head(raw, 8) ---
+     Country Year     Status Life expectancy Adult Mortality infant deaths
+ Afghanistan 2015 Developing            65.0             263            62
+ Afghanistan 2014 Developing            59.9             271            64
+ Afghanistan 2013 Developing            59.9             268            66
+ Afghanistan 2012 Developing            59.5             272            69
+ Afghanistan 2011 Developing            59.2             275            71
+ Afghanistan 2010 Developing            58.8             279            74
+ Afghanistan 2009 Developing            58.6             281            77
+ Afghanistan 2008 Developing            58.1             287            80
+ Alcohol percentage expenditure Hepatitis B Measles  BMI under-five deaths
+    0.01              71.279624          65    1154 19.1                83
+    0.01              73.523582          62     492 18.6                86
+    0.01              73.219243          64     430 18.1                89
+    0.01              78.184215          67    2787 17.6                93
+    0.01               7.097109          68    3013 17.2                97
+    0.01              79.679367          66    1989 16.7               102
+    0.01              56.762217          63    2861 16.2               106
+    0.03              25.873925          64    1599 15.7               110
+ Polio Total expenditure Diphtheria HIV/AIDS       GDP Population
+     6              8.16         65      0.1 584.25921   33736494
+    58              8.18         62      0.1 612.69651     327582
+    62              8.13         64      0.1 631.74498   31731688
+    67              8.52         67      0.1 669.95900    3696958
+    68              7.87         68      0.1  63.53723    2978599
+    66              9.20         66      0.1 553.32894    2883167
+    63              9.42         63      0.1 445.89330     284331
+    64              8.33         64      0.1 373.36112    2729431
+ thinness  1-19 years thinness 5-9 years Income composition of resources
+                 17.2               17.3                           0.479
+                 17.5               17.5                           0.476
+                 17.7               17.7                           0.470
+                 17.9               18.0                           0.463
+                 18.2               18.2                           0.454
+                 18.4               18.4                           0.448
+                 18.6               18.7                           0.434
+                 18.8               18.9                           0.433
+ Schooling
+      10.1
+      10.0
+       9.9
+       9.8
+       9.5
+       9.2
+       8.9
+       8.7
+
+--- tail(raw, 4) ---
+  Country Year     Status Life expectancy Adult Mortality infant deaths Alcohol
+ Zimbabwe 2003 Developing            44.5             715            26    4.06
+ Zimbabwe 2002 Developing            44.8              73            25    4.43
+ Zimbabwe 2001 Developing            45.3             686            25    1.72
+ Zimbabwe 2000 Developing            46.0             665            24    1.68
+ percentage expenditure Hepatitis B Measles  BMI under-five deaths Polio
+                      0           7     998 26.7                41     7
+                      0          73     304 26.3                40    73
+                      0          76     529 25.9                39    76
+                      0          79    1483 25.5                39    78
+ Total expenditure Diphtheria HIV/AIDS       GDP Population
+              6.52         68     36.7 453.35116   12633897
+              6.53         71     39.8  57.34834     125525
+              6.16         75     42.1 548.58731   12366165
+              7.10         78     43.5 547.35888   12222251
+ thinness  1-19 years thinness 5-9 years Income composition of resources
+                  9.8                9.9                           0.418
+                  1.2                1.3                           0.427
+                  1.6                1.7                           0.427
+                 11.0               11.2                           0.434
+ Schooling
+       9.5
+      10.0
+       9.8
+       9.8
+
+--- summary(raw) ---
+   Country               Year         Status          Life expectancy
+ Length:2938        Min.   :2000   Length:2938        Min.   :36.30  
+ Class :character   1st Qu.:2004   Class :character   1st Qu.:63.10  
+ Mode  :character   Median :2008   Mode  :character   Median :72.10  
+                    Mean   :2008                      Mean   :69.22  
+                    3rd Qu.:2012                      3rd Qu.:75.70  
+                    Max.   :2015                      Max.   :89.00  
+                                                      NA's   :10     
+ Adult Mortality infant deaths       Alcohol        percentage expenditure
+ Min.   :  1.0   Min.   :   0.0   Min.   : 0.0100   Min.   :    0.000     
+ 1st Qu.: 74.0   1st Qu.:   0.0   1st Qu.: 0.8775   1st Qu.:    4.685     
+ Median :144.0   Median :   3.0   Median : 3.7550   Median :   64.913     
+ Mean   :164.8   Mean   :  30.3   Mean   : 4.6029   Mean   :  738.251     
+ 3rd Qu.:228.0   3rd Qu.:  22.0   3rd Qu.: 7.7025   3rd Qu.:  441.534     
+ Max.   :723.0   Max.   :1800.0   Max.   :17.8700   Max.   :19479.912     
+ NA's   :10                       NA's   :194                             
+  Hepatitis B       Measles              BMI        under-five deaths
+ Min.   : 1.00   Min.   :     0.0   Min.   : 1.00   Min.   :   0.00  
+ 1st Qu.:77.00   1st Qu.:     0.0   1st Qu.:19.30   1st Qu.:   0.00  
+ Median :92.00   Median :    17.0   Median :43.50   Median :   4.00  
+ Mean   :80.94   Mean   :  2419.6   Mean   :38.32   Mean   :  42.04  
+ 3rd Qu.:97.00   3rd Qu.:   360.2   3rd Qu.:56.20   3rd Qu.:  28.00  
+ Max.   :99.00   Max.   :212183.0   Max.   :87.30   Max.   :2500.00  
+ NA's   :553                        NA's   :34                       
+     Polio       Total expenditure   Diphtheria       HIV/AIDS     
+ Min.   : 3.00   Min.   : 0.370    Min.   : 2.00   Min.   : 0.100  
+ 1st Qu.:78.00   1st Qu.: 4.260    1st Qu.:78.00   1st Qu.: 0.100  
+ Median :93.00   Median : 5.755    Median :93.00   Median : 0.100  
+ Mean   :82.55   Mean   : 5.938    Mean   :82.32   Mean   : 1.742  
+ 3rd Qu.:97.00   3rd Qu.: 7.492    3rd Qu.:97.00   3rd Qu.: 0.800  
+ Max.   :99.00   Max.   :17.600    Max.   :99.00   Max.   :50.600  
+ NA's   :19      NA's   :226       NA's   :19                      
+      GDP              Population        thinness  1-19 years
+ Min.   :1.681e+00   Min.   :3.400e+01   Min.   : 0.10       
+ 1st Qu.:4.639e+02   1st Qu.:1.958e+05   1st Qu.: 1.60       
+ Median :1.767e+03   Median :1.387e+06   Median : 3.30       
+ Mean   :7.483e+03   Mean   :1.275e+07   Mean   : 4.84       
+ 3rd Qu.:5.911e+03   3rd Qu.:7.420e+06   3rd Qu.: 7.20       
+ Max.   :1.192e+05   Max.   :1.294e+09   Max.   :27.70       
+ NA's   :448         NA's   :652         NA's   :34          
+ thinness 5-9 years Income composition of resources   Schooling    
+ Min.   : 0.10      Min.   :0.0000                  Min.   : 0.00  
+ 1st Qu.: 1.50      1st Qu.:0.4930                  1st Qu.:10.10  
+ Median : 3.30      Median :0.6770                  Median :12.30  
+ Mean   : 4.87      Mean   :0.6276                  Mean   :11.99  
+ 3rd Qu.: 7.20      3rd Qu.:0.7790                  3rd Qu.:14.30  
+ Max.   :28.60      Max.   :0.9480                  Max.   :20.70  
+ NA's   :34         NA's   :167                     NA's   :163    
+
+--- Unique countries / years / status ---
+n countries : 193
+year range  : 2000 - 2015
+status table:
+
+ Developed Developing 
+       512       2426 
+
+--- sessionInfo() ---
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] gridExtra_2.3.1 corrplot_0.95   scales_1.4.0    ggplot2_4.0.3  
+[5] stringr_1.6.0   tidyr_1.3.2     dplyr_1.2.1     readr_2.2.0    
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.7.3        cli_3.6.6          rlang_1.3.0        stringi_1.8.9     
+ [5] purrr_1.2.2        generics_0.1.4     S7_0.2.2           glue_1.8.1        
+ [9] hms_1.1.4          tibble_3.3.1       tzdb_0.5.0         lifecycle_1.0.5   
+[13] compiler_4.5.0     RColorBrewer_1.1-3 pkgconfig_2.0.3    farver_2.1.2      
+[17] R6_2.6.1           tidyselect_1.2.1   pillar_1.11.1      magrittr_2.0.5    
+[21] withr_3.0.3        tools_4.5.0        gtable_0.3.6      

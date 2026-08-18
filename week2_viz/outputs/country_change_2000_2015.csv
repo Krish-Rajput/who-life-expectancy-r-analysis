@@ -1,0 +1,184 @@
+"country","country_s","status","region","y2000","y2015","delta"
+"Afghanistan","Afghanistan","Developing","Eastern Mediterranean",54.8,65,10.2
+"Albania","Albania","Developing","Europe",72.6,77.8,5.2
+"Algeria","Algeria","Developing","Africa",71.3,75.6,4.3
+"Angola","Angola","Developing","Africa",45.3,52.4,7.1
+"Antigua and Barbuda","Antigua and Barbuda","Developing","Americas",73.6,76.4,2.80000000000001
+"Argentina","Argentina","Developing","Americas",74.1,76.3,2.2
+"Armenia","Armenia","Developing","Europe",72,74.8,2.8
+"Australia","Australia","Developed","Western Pacific",79.5,82.8,3.3
+"Austria","Austria","Developed","Europe",78.1,81.5,3.40000000000001
+"Azerbaijan","Azerbaijan","Developing","Europe",66.6,72.7,6.10000000000001
+"Bahamas","Bahamas","Developing","Americas",72.6,76.1,3.5
+"Bahrain","Bahrain","Developing","Eastern Mediterranean",74.5,76.9,2.40000000000001
+"Bangladesh","Bangladesh","Developing","South-East Asia",65.3,71.8,6.5
+"Barbados","Barbados","Developing","Americas",73.3,75.5,2.2
+"Belarus","Belarus","Developing","Europe",68,72.3,4.3
+"Belgium","Belgium","Developed","Europe",77.6,81.1,3.5
+"Belize","Belize","Developing","Americas",68.3,71,2.7
+"Benin","Benin","Developing","Africa",55.4,60,4.6
+"Bhutan","Bhutan","Developing","South-East Asia",62,69.8,7.8
+"Bolivia (Plurinational State of)","Bolivia","Developing","Americas",62.6,77,14.4
+"Bosnia and Herzegovina","Bosnia and Herzegovina","Developing","Europe",74.6,77.4,2.80000000000001
+"Botswana","Botswana","Developing","Africa",47.8,65.7,17.9
+"Brazil","Brazil","Developing","Americas",75,75,0
+"Brunei Darussalam","Brunei Darussalam","Developing","Western Pacific",74.4,77.7,3.3
+"Bulgaria","Bulgaria","Developed","Europe",71.1,74.5,3.40000000000001
+"Burkina Faso","Burkina Faso","Developing","Africa",51,59.9,8.9
+"Burundi","Burundi","Developing","Africa",58,59.6,1.6
+"Cabo Verde","Cabo Verde","Developing","Africa",69.9,73.3,3.39999999999999
+"Cambodia","Cambodia","Developing","Western Pacific",57.7,68.7,11
+"Cameroon","Cameroon","Developing","Africa",51.4,57.3,5.9
+"Canada","Canada","Developing","Americas",79.1,82.2,3.10000000000001
+"Central African Republic","Central African Republic","Developing","Africa",46,52.5,6.5
+"Chad","Chad","Developing","Africa",47.6,53.1,5.5
+"Chile","Chile","Developing","Americas",77.3,85,7.7
+"China","China","Developing","Western Pacific",71.7,76.1,4.39999999999999
+"Colombia","Colombia","Developing","Americas",71.4,74.8,3.39999999999999
+"Comoros","Comoros","Developing","Africa",59.5,63.5,4
+"Congo","Congo","Developing","Africa",52.9,64.7,11.8
+"Costa Rica","Costa Rica","Developing","Americas",77.6,79.6,2
+"Croatia","Croatia","Developed","Europe",74.7,78,3.3
+"Cuba","Cuba","Developing","Americas",76.9,79.1,2.19999999999999
+"Cyprus","Cyprus","Developed","Europe",78.1,85,6.90000000000001
+"Czechia","Czechia","Developed","Europe",74.7,78.8,4.09999999999999
+"Côte d'Ivoire","Côte d'Ivoire","Developing","Africa",47.9,53.3,5.4
+"Democratic People's Republic of Korea","DPR Korea","Developing","Western Pacific",65.4,76,10.6
+"Democratic Republic of the Congo","DR Congo","Developing","Africa",51.3,59.8,8.5
+"Denmark","Denmark","Developed","Europe",76.9,86,9.09999999999999
+"Djibouti","Djibouti","Developing","Africa",57.4,63.5,6.1
+"Dominican Republic","Dominican Republic","Developing","Americas",72,73.9,1.90000000000001
+"Ecuador","Ecuador","Developing","Americas",72.8,76.2,3.40000000000001
+"Egypt","Egypt","Developing","Africa",68.8,79,10.2
+"El Salvador","El Salvador","Developing","Americas",69,73.5,4.5
+"Equatorial Guinea","Equatorial Guinea","Developing","Africa",52.7,58.2,5.5
+"Eritrea","Eritrea","Developing","Africa",45.3,64.7,19.4
+"Estonia","Estonia","Developing","Europe",78,77.6,-0.400000000000006
+"Ethiopia","Ethiopia","Developing","Africa",51.2,64.8,13.6
+"Fiji","Fiji","Developing","Western Pacific",67.7,69.9,2.2
+"Finland","Finland","Developing","Europe",77.5,81.1,3.59999999999999
+"France","France","Developing","Europe",78.8,82.4,3.60000000000001
+"Gabon","Gabon","Developing","Africa",61,66,5
+"Gambia","Gambia","Developing","Africa",55.9,61.1,5.2
+"Georgia","Georgia","Developing","Europe",71.8,74.4,2.60000000000001
+"Germany","Germany","Developed","Europe",78,81,3
+"Ghana","Ghana","Developing","Africa",57.2,62.4,5.2
+"Greece","Greece","Developing","Europe",78.2,81,2.8
+"Grenada","Grenada","Developing","Americas",74,73.6,-0.400000000000006
+"Guatemala","Guatemala","Developing","Americas",67.7,71.9,4.2
+"Guinea","Guinea","Developing","Africa",52.5,59,6.5
+"Guinea-Bissau","Guinea-Bissau","Developing","Africa",52.1,58.9,6.8
+"Guyana","Guyana","Developing","Americas",65.4,66.2,0.799999999999997
+"Haiti","Haiti","Developing","Americas",58.6,63.5,4.9
+"Honduras","Honduras","Developing","Americas",71,74.6,3.59999999999999
+"Hungary","Hungary","Developed","Europe",71.7,75.8,4.09999999999999
+"Iceland","Iceland","Developed","Europe",79.7,82.7,3
+"India","India","Developing","South-East Asia",62.5,68.3,5.8
+"Indonesia","Indonesia","Developing","South-East Asia",66.3,69.1,2.8
+"Iran (Islamic Republic of)","Iran","Developing","Eastern Mediterranean",73,75.5,2.5
+"Iraq","Iraq","Developing","Eastern Mediterranean",70,68.9,-1.09999999999999
+"Ireland","Ireland","Developed","Europe",76.4,81.4,5
+"Israel","Israel","Developing","Europe",78.9,82.5,3.59999999999999
+"Italy","Italy","Developed","Europe",79.4,82.7,3.3
+"Jamaica","Jamaica","Developing","Americas",72.6,76.2,3.60000000000001
+"Japan","Japan","Developed","Western Pacific",81.1,83.7,2.60000000000001
+"Jordan","Jordan","Developing","Eastern Mediterranean",71.7,74.1,2.39999999999999
+"Kazakhstan","Kazakhstan","Developing","Europe",63.9,72,8.1
+"Kenya","Kenya","Developing","Africa",51.9,63.4,11.5
+"Kiribati","Kiribati","Developing","Western Pacific",64.1,66.3,2.2
+"Kuwait","Kuwait","Developing","Eastern Mediterranean",73.2,74.7,1.5
+"Kyrgyzstan","Kyrgyzstan","Developing","Europe",66.6,71.1,4.5
+"Lao People's Democratic Republic","Lao PDR","Developing","Western Pacific",58.1,65.7,7.6
+"Latvia","Latvia","Developed","Europe",71,74.6,3.59999999999999
+"Lebanon","Lebanon","Developing","Eastern Mediterranean",72.7,74.9,2.2
+"Lesotho","Lesotho","Developing","Africa",49.3,53.7,4.40000000000001
+"Liberia","Liberia","Developing","Africa",51.9,61.4,9.5
+"Libya","Libya","Developing","Africa",78,72.7,-5.3
+"Lithuania","Lithuania","Developed","Europe",71.6,73.6,2
+"Luxembourg","Luxembourg","Developed","Europe",77.8,82,4.2
+"Madagascar","Madagascar","Developing","Africa",57.9,65.5,7.6
+"Malawi","Malawi","Developing","Africa",43.1,58.3,15.2
+"Malaysia","Malaysia","Developing","Western Pacific",72.4,75,2.59999999999999
+"Maldives","Maldives","Developing","South-East Asia",69.6,78.5,8.90000000000001
+"Mali","Mali","Developing","Africa",49.8,58.2,8.40000000000001
+"Malta","Malta","Developed","Europe",77.5,81.7,4.2
+"Mauritania","Mauritania","Developing","Africa",60,63.1,3.1
+"Mauritius","Mauritius","Developing","Africa",71,74.6,3.59999999999999
+"Mexico","Mexico","Developing","Americas",74.8,76.7,1.90000000000001
+"Micronesia (Federated States of)","Micronesia","Developing","Western Pacific",67,69.4,2.40000000000001
+"Mongolia","Mongolia","Developing","Western Pacific",62.8,68.8,6
+"Montenegro","Montenegro","Developing","Europe",73,76.1,3.09999999999999
+"Morocco","Morocco","Developing","Africa",68.6,74.3,5.7
+"Mozambique","Mozambique","Developing","Africa",49,57.6,8.6
+"Myanmar","Myanmar","Developing","South-East Asia",62.1,66.6,4.49999999999999
+"Namibia","Namibia","Developing","Africa",57.4,65.8,8.4
+"Nepal","Nepal","Developing","South-East Asia",62.5,69.2,6.7
+"Netherlands","Netherlands","Developed","Europe",78.1,81.9,3.80000000000001
+"New Zealand","New Zealand","Developed","Western Pacific",78.6,81.6,3
+"Nicaragua","Nicaragua","Developing","Americas",73,74.8,1.8
+"Niger","Niger","Developing","Africa",50,61.8,11.8
+"Nigeria","Nigeria","Developing","Africa",47.1,54.5,7.4
+"Norway","Norway","Developed","Europe",78.5,81.8,3.3
+"Oman","Oman","Developing","Eastern Mediterranean",72.6,76.6,4
+"Pakistan","Pakistan","Developing","Eastern Mediterranean",62.8,66.4,3.60000000000001
+"Panama","Panama","Developing","Americas",75.7,77.8,2.09999999999999
+"Papua New Guinea","Papua New Guinea","Developing","Western Pacific",58.9,62.9,4
+"Paraguay","Paraguay","Developing","Americas",79,74,-5
+"Peru","Peru","Developing","Americas",71.4,75.5,4.09999999999999
+"Philippines","Philippines","Developing","Western Pacific",66.8,68.5,1.7
+"Poland","Poland","Developed","Europe",73.7,77.5,3.8
+"Portugal","Portugal","Developed","Europe",76.6,81.1,4.5
+"Qatar","Qatar","Developing","Eastern Mediterranean",76.2,78.2,2
+"Republic of Korea","Korea, Rep.","Developing","Western Pacific",76,82.3,6.3
+"Republic of Moldova","Moldova","Developing","Europe",67.1,72.1,5
+"Romania","Romania","Developed","Europe",77,75,-2
+"Russian Federation","Russia","Developing","Europe",65,75,10
+"Rwanda","Rwanda","Developing","Africa",48.3,66.1,17.8
+"Saint Lucia","Saint Lucia","Developing","Americas",71.6,75.2,3.60000000000001
+"Saint Vincent and the Grenadines","Saint Vincent and the Grenadines","Developing","Americas",79,73.2,-5.8
+"Samoa","Samoa","Developing","Western Pacific",72,74,2
+"Sao Tome and Principe","Sao Tome and Principe","Developing","Africa",62.6,67.5,4.9
+"Saudi Arabia","Saudi Arabia","Developing","Eastern Mediterranean",72.6,74.5,1.90000000000001
+"Senegal","Senegal","Developing","Africa",57.5,66.7,9.2
+"Serbia","Serbia","Developing","Europe",72.6,75.6,3
+"Seychelles","Seychelles","Developing","Africa",71.8,73.2,1.40000000000001
+"Sierra Leone","Sierra Leone","Developing","Africa",39,51,12
+"Singapore","Singapore","Developed","Western Pacific",78.3,83.1,4.8
+"Slovakia","Slovakia","Developed","Europe",73,76.7,3.7
+"Slovenia","Slovenia","Developed","Europe",76,88,12
+"Solomon Islands","Solomon Islands","Developing","Western Pacific",65.8,69.2,3.40000000000001
+"Somalia","Somalia","Developing","Africa",55,55,0
+"South Africa","South Africa","Developing","Africa",57.3,62.9,5.6
+"South Sudan","South Sudan","Developing","Africa",48.9,57.3,8.4
+"Spain","Spain","Developed","Europe",79.1,82.8,3.7
+"Sri Lanka","Sri Lanka","Developing","South-East Asia",71.5,74.9,3.40000000000001
+"Sudan","Sudan","Developing","Africa",58.6,64.1,5.49999999999999
+"Suriname","Suriname","Developing","Americas",67.4,71.6,4.19999999999999
+"Swaziland","Swaziland","Developing","Africa",48.4,58.9,10.5
+"Sweden","Sweden","Developed","Europe",79.6,82.4,2.80000000000001
+"Switzerland","Switzerland","Developed","Europe",79.7,83.4,3.7
+"Syrian Arab Republic","Syria","Developing","Eastern Mediterranean",72.6,64.5,-8.09999999999999
+"Tajikistan","Tajikistan","Developing","Europe",63.7,69.7,6
+"Thailand","Thailand","Developing","South-East Asia",71.1,74.9,3.80000000000001
+"The former Yugoslav republic of Macedonia","North Macedonia","Developing","Europe",72.6,75.7,3.10000000000001
+"Timor-Leste","Timor-Leste","Developing","South-East Asia",58.7,68.3,9.59999999999999
+"Togo","Togo","Developing","Africa",54.6,59.9,5.3
+"Tonga","Tonga","Developing","Western Pacific",71.6,73.5,1.90000000000001
+"Trinidad and Tobago","Trinidad and Tobago","Developing","Americas",69.1,71.2,2.10000000000001
+"Tunisia","Tunisia","Developing","Africa",72.9,75.3,2.39999999999999
+"Turkey","Turkey","Developing","Europe",74,75.8,1.8
+"Turkmenistan","Turkmenistan","Developing","Europe",63.8,66.3,2.5
+"Uganda","Uganda","Developing","Africa",46.6,62.3,15.7
+"Ukraine","Ukraine","Developing","Europe",67.5,71.3,3.8
+"United Arab Emirates","United Arab Emirates","Developing","Eastern Mediterranean",74.2,77.1,2.89999999999999
+"United Kingdom of Great Britain and Northern Ireland","United Kingdom","Developed","Europe",77.8,81.2,3.40000000000001
+"United Republic of Tanzania","Tanzania","Developing","Africa",49.2,61.8,12.6
+"United States of America","United States","Developed","Americas",76.8,79.3,2.5
+"Uruguay","Uruguay","Developing","Americas",75.1,77,1.90000000000001
+"Uzbekistan","Uzbekistan","Developing","Europe",67.1,69.4,2.30000000000001
+"Vanuatu","Vanuatu","Developing","Western Pacific",69,72,3
+"Venezuela (Bolivarian Republic of)","Venezuela","Developing","Americas",72.5,74.1,1.59999999999999
+"Viet Nam","Viet Nam","Developing","Western Pacific",73.4,76,2.59999999999999
+"Yemen","Yemen","Developing","Eastern Mediterranean",68,65.7,-2.3
+"Zambia","Zambia","Developing","Africa",43.8,61.8,18
+"Zimbabwe","Zimbabwe","Developing","Africa",46,67,21

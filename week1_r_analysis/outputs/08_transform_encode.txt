@@ -1,0 +1,58 @@
+============================================================
+SECTION 8. TRANSFORMATIONS, NORMALISATION, ENCODING
+============================================================
+
+Log1p transforms (right-skewed size / count / money variables):
+  gdp, population, measles, infant_deaths, under_five_deaths, percentage_expenditure, hiv_aids
+
+Z-score columns created (mean 0, sd 1):
+  z_life_expectancy, z_adult_mortality, z_alcohol, z_hepatitis_b, z_bmi, z_polio, z_total_expenditure, z_diphtheria, z_thinness_1_19, z_thinness_5_9, z_income_composition, z_schooling, z_log_gdp, z_log_population, z_log_measles, z_log_infant_deaths, z_log_under_five_deaths, z_log_percentage_expenditure, z_log_hiv_aids
+
+Min-max [0,1] illustration columns:
+  mm_life_expectancy, mm_adult_mortality, mm_schooling, mm_bmi, mm_alcohol
+
+Categorical encoding:
+  status_developed = 1 if Developed, 0 if Developing
+  country retained as an identifier / factor (193 levels).
+  One-hot encoding of country is deliberately NOT applied: it would
+  create a 192-column sparse block that is useless for the EDA goals
+  of this week and would leak country identity into any later model.
+
+year_c = year - 2007.5  (centred time trend)
+
+--- Verification of z-scores (should be ~0 / ~1) ---
+     z_life_expectancy z_adult_mortality z_alcohol z_hepatitis_b z_bmi z_polio
+mean                 0                 0         0             0     0       0
+sd                   1                 1         1             1     1       1
+     z_total_expenditure z_diphtheria z_thinness_1_19 z_thinness_5_9
+mean                   0            0               0              0
+sd                     1            1               1              1
+     z_income_composition z_schooling z_log_gdp z_log_population z_log_measles
+mean                    0           0         0                0             0
+sd                      1           1         1                1             1
+     z_log_infant_deaths z_log_under_five_deaths z_log_percentage_expenditure
+mean                   0                       0                            0
+sd                     1                       1                            1
+     z_log_hiv_aids
+mean              0
+sd                1
+
+--- Encoding check ---
+            
+                0    1
+  Developing 2416    0
+  Developed     0  512
+
+--- str() of the modelling-ready frame (selected columns) ---
+tibble [2,928 x 11] (S3: tbl_df/tbl/data.frame)
+ $ country          : chr [1:2928] "Afghanistan" "Afghanistan" "Afghanistan" "Afghanistan" ...
+ $ year             : int [1:2928] 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 ...
+ $ status           : Factor w/ 2 levels "Developing","Developed": 1 1 1 1 1 1 1 1 1 1 ...
+ $ status_developed : int [1:2928] 0 0 0 0 0 0 0 0 0 0 ...
+ $ life_expectancy  : num [1:2928] 54.8 55.3 56.2 56.7 57 57.3 57.3 57.5 58.1 58.6 ...
+ $ z_life_expectancy: num [1:2928] -1.51 -1.46 -1.37 -1.32 -1.28 ...
+ $ log_gdp          : num [1:2928] 4.75 4.77 5.24 5.3 5.39 ...
+ $ z_log_gdp        : num [1:2928] -1.88 -1.86 -1.57 -1.54 -1.48 ...
+ $ schooling        : num [1:2928] 5.5 5.9 6.2 6.5 6.8 7.9 8.1 8.4 8.7 8.9 ...
+ $ flag_pop_missing : int [1:2928] 0 0 0 0 0 0 0 0 0 0 ...
+ $ flag_hep_missing : int [1:2928] 0 0 0 0 0 0 0 0 0 0 ...

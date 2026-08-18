@@ -1,0 +1,265 @@
+============================================================
+SECTION 3. TRAINING-SAMPLE MODEL SUMMARIES
+============================================================
+
+--- M0 intercept-only ---
+
+Call:
+lm(formula = f0, data = train)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-32.996  -6.096   2.704   6.704  19.704 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  69.2955     0.2129   325.4   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 9.598 on 2031 degrees of freedom
+
+
+--- M1 status + year ---
+
+Call:
+lm(formula = f1, data = train)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-31.797  -5.590   0.953   6.383  21.966 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)    
+(Intercept)      67.21131    0.20235 332.158   <2e-16 ***
+status_developed 12.03159    0.48617  24.748   <2e-16 ***
+year_c            0.35414    0.03991   8.873   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 8.294 on 2029 degrees of freedom
+Multiple R-squared:  0.2541,	Adjusted R-squared:  0.2534 
+F-statistic: 345.6 on 2 and 2029 DF,  p-value: < 2.2e-16
+
+
+--- M2 core covariates ---
+
+Call:
+lm(formula = f2, data = train)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-17.4867  -2.3436  -0.0077   2.3607  19.0231 
+
+Coefficients:
+                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)      49.256775   0.666723  73.879   <2e-16 ***
+schooling         1.075835   0.041357  26.013   <2e-16 ***
+log_gdp           1.428715   0.082034  17.416   <2e-16 ***
+adult_mortality  -0.018765   0.001059 -17.722   <2e-16 ***
+hiv_aids         -0.622964   0.026316 -23.672   <2e-16 ***
+status_developed  0.731930   0.309998   2.361   0.0183 *  
+year_c           -0.009315   0.021624  -0.431   0.6667    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 4.297 on 2025 degrees of freedom
+Multiple R-squared:  0.8001,	Adjusted R-squared:  0.7995 
+F-statistic:  1351 on 6 and 2025 DF,  p-value: < 2.2e-16
+
+
+--- M3 core + region  (PRIMARY LINEAR MODEL) ---
+
+Call:
+lm(formula = f3, data = train)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-22.9038  -2.1987  -0.0509   2.3959  15.5799 
+
+Coefficients:
+                              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                 48.9315533  0.6174748  79.245  < 2e-16 ***
+schooling                    0.8230658  0.0401446  20.503  < 2e-16 ***
+log_gdp                      1.2414081  0.0753601  16.473  < 2e-16 ***
+adult_mortality             -0.0155149  0.0009762 -15.894  < 2e-16 ***
+hiv_aids                    -0.4346547  0.0257298 -16.893  < 2e-16 ***
+status_developed             1.2468060  0.3241092   3.847 0.000123 ***
+year_c                       0.0739841  0.0200683   3.687 0.000233 ***
+regionEastern Mediterranean  4.9319000  0.3815596  12.926  < 2e-16 ***
+regionSouth-East Asia        4.1722208  0.4907921   8.501  < 2e-16 ***
+regionWestern Pacific        5.0342618  0.3238334  15.546  < 2e-16 ***
+regionAmericas               6.3502897  0.3257271  19.496  < 2e-16 ***
+regionEurope                 5.3811171  0.3466901  15.521  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.9 on 2020 degrees of freedom
+Multiple R-squared:  0.8358,	Adjusted R-squared:  0.8349 
+F-statistic: 934.8 on 11 and 2020 DF,  p-value: < 2.2e-16
+
+
+--- M4 schooling × status interaction ---
+
+Call:
+lm(formula = f4, data = train)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-22.8067  -2.1927  -0.0773   2.3688  15.5478 
+
+Coefficients:
+                             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                 48.730380   0.622360  78.299  < 2e-16 ***
+schooling                    0.849920   0.041615  20.423  < 2e-16 ***
+status_developed             6.091038   2.035302   2.993 0.002799 ** 
+log_gdp                      1.234019   0.075333  16.381  < 2e-16 ***
+adult_mortality             -0.015515   0.000975 -15.913  < 2e-16 ***
+hiv_aids                    -0.435242   0.025700 -16.935  < 2e-16 ***
+year_c                       0.075025   0.020049   3.742 0.000188 ***
+regionEastern Mediterranean  4.896932   0.381382  12.840  < 2e-16 ***
+regionSouth-East Asia        4.113610   0.490811   8.381  < 2e-16 ***
+regionWestern Pacific        5.003408   0.323701  15.457  < 2e-16 ***
+regionAmericas               6.270089   0.327036  19.172  < 2e-16 ***
+regionEurope                 5.253851   0.350279  14.999  < 2e-16 ***
+schooling:status_developed  -0.306367   0.127081  -2.411 0.016007 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.895 on 2019 degrees of freedom
+Multiple R-squared:  0.8363,	Adjusted R-squared:  0.8353 
+F-statistic: 859.4 on 12 and 2019 DF,  p-value: < 2.2e-16
+
+
+--- stepAIC starting from M_big ---
+
+Call:
+lm(formula = life_expectancy ~ schooling + log_gdp + adult_mortality + 
+    hiv_aids + status_developed + year_c + region + polio, data = train)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-22.7419  -2.1728  -0.0805   2.1409  16.8030 
+
+Coefficients:
+                             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                 47.469726   0.622510  76.255  < 2e-16 ***
+schooling                    0.739788   0.040193  18.406  < 2e-16 ***
+log_gdp                      1.177011   0.073996  15.906  < 2e-16 ***
+adult_mortality             -0.015236   0.000955 -15.954  < 2e-16 ***
+hiv_aids                    -0.434782   0.025161 -17.280  < 2e-16 ***
+status_developed             1.400479   0.317348   4.413 1.07e-05 ***
+year_c                       0.072051   0.019626   3.671 0.000248 ***
+regionEastern Mediterranean  4.740799   0.373654  12.688  < 2e-16 ***
+regionSouth-East Asia        4.043408   0.480135   8.421  < 2e-16 ***
+regionWestern Pacific        4.721963   0.318325  14.834  < 2e-16 ***
+regionAmericas               6.080870   0.319750  19.018  < 2e-16 ***
+regionEurope                 5.028155   0.340994  14.746  < 2e-16 ***
+polio                        0.038167   0.003951   9.659  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.814 on 2019 degrees of freedom
+Multiple R-squared:  0.8431,	Adjusted R-squared:  0.8421 
+F-statistic: 903.8 on 12 and 2019 DF,  p-value: < 2.2e-16
+
+
+--- Nested ANOVA (training) ---
+M0 vs M1
+Analysis of Variance Table
+
+Model 1: life_expectancy ~ 1
+Model 2: life_expectancy ~ status_developed + year_c
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1   2031 187112                                  
+2   2029 139568  2     47544 345.59 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+M1 vs M2
+Analysis of Variance Table
+
+Model 1: life_expectancy ~ status_developed + year_c
+Model 2: life_expectancy ~ schooling + log_gdp + adult_mortality + hiv_aids + 
+    status_developed + year_c
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1   2029 139568                                  
+2   2025  37396  4    102173 1383.2 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+M2 vs M3
+Analysis of Variance Table
+
+Model 1: life_expectancy ~ schooling + log_gdp + adult_mortality + hiv_aids + 
+    status_developed + year_c
+Model 2: life_expectancy ~ schooling + log_gdp + adult_mortality + hiv_aids + 
+    status_developed + year_c + region
+  Res.Df   RSS Df Sum of Sq      F    Pr(>F)    
+1   2025 37396                                  
+2   2020 30722  5    6673.5 87.756 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+M3 vs M4
+Analysis of Variance Table
+
+Model 1: life_expectancy ~ schooling + log_gdp + adult_mortality + hiv_aids + 
+    status_developed + year_c + region
+Model 2: life_expectancy ~ schooling * status_developed + log_gdp + adult_mortality + 
+    hiv_aids + year_c + region
+  Res.Df   RSS Df Sum of Sq      F  Pr(>F)  
+1   2020 30722                              
+2   2019 30634  1    88.184 5.8119 0.01601 *
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+--- rpart cp table ---
+            CP nsplit rel error    xerror        xstd
+1  0.567842327      0 1.0000000 1.0009600 0.028464946
+2  0.122453423      1 0.4321577 0.4326718 0.013435140
+3  0.046565290      2 0.3097043 0.3109788 0.011328351
+4  0.043320937      3 0.2631390 0.2676003 0.011209450
+5  0.021812752      4 0.2198180 0.2226981 0.008905095
+6  0.015244156      5 0.1980053 0.2039302 0.008618394
+7  0.012819904      6 0.1827611 0.1930447 0.008191606
+8  0.010985359      7 0.1699412 0.1820203 0.007773850
+9  0.008412644      8 0.1589559 0.1711726 0.007534626
+10 0.006662921      9 0.1505432 0.1585343 0.007303227
+11 0.006270371     10 0.1438803 0.1542570 0.006402679
+12 0.005031267     11 0.1376099 0.1467084 0.006298208
+13 0.004789291     12 0.1325786 0.1440870 0.006320193
+14 0.004382842     13 0.1277894 0.1407894 0.006224861
+15 0.004000000     14 0.1234065 0.1299605 0.005995882
+
+--- GAM ---
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+life_expectancy ~ s(schooling, k = 6) + s(log_gdp, k = 6) + s(adult_mortality, 
+    k = 6) + s(hiv_aids, k = 6) + status_developed + year_c + 
+    region
+
+Parametric coefficients:
+                            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                 67.62411    0.21319 317.199  < 2e-16 ***
+status_developed             1.31626    0.29873   4.406 1.11e-05 ***
+year_c                       0.07579    0.01723   4.398 1.15e-05 ***
+regionEastern Mediterranean  1.34173    0.36768   3.649  0.00027 ***
+regionSouth-East Asia        0.34814    0.45295   0.769  0.44221    
+regionWestern Pacific        1.51714    0.31979   4.744 2.24e-06 ***
+regionAmericas               3.09874    0.31242   9.918  < 2e-16 ***
+regionEurope                 2.06262    0.33627   6.134 1.03e-09 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Approximate significance of smooth terms:
+                     edf Ref.df      F p-value    
+s(schooling)       4.704  4.957  81.24  <2e-16 ***
+s(log_gdp)         4.342  4.808  45.77  <2e-16 ***
+s(adult_mortality) 4.902  4.993 113.86  <2e-16 ***
+s(hiv_aids)        4.643  4.933  95.46  <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+R-sq.(adj) =  0.881   Deviance explained = 88.2%
+-REML =   5355  Scale est. = 11.007    n = 2032

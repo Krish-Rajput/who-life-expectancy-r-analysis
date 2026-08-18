@@ -1,0 +1,15 @@
+n=2928
+countries=183
+le_mean=69.22
+le_devd=79.2
+le_deving=67.11
+gap=12.09
+glob_2000=66.75
+glob_2015=71.62
+gain_global=4.87
+top_gainer=Zimbabwe 21
+top_loser=Syria -8.1
+r_school=0.732
+r_hiv=-0.557
+africa_2015=62.7
+europe_2015=77.9

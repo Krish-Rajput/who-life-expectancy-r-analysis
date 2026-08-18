@@ -1,0 +1,9 @@
+============================================================
+SECTION 12. DELIVERABLE FILES
+============================================================
+
+Cleaned CSV : data/life_expectancy_cleaned.csv
+Rows x cols : 2928 x 59
+Numeric missing cells remaining (core num_cols): 0
+
+Key metrics written to outputs/key_metrics.txt

@@ -1,0 +1,37 @@
+============================================================
+SECTION 4–5. HOLD-OUT AND CROSS-VALIDATION
+============================================================
+
+Hold-out performance (country-level split):
+                  model    n  RMSE   MAE         R2
+   M0 intercept / train 2032 9.596 7.908  0.0000000
+    M0 intercept / test  896 9.354 7.490 -0.0006086
+ M1 status+year / train 2032 8.288 6.683  0.2540922
+  M1 status+year / test  896 7.945 6.399  0.2781003
+        M2 core / train 2032 4.290 3.155  0.8001421
+         M2 core / test  896 4.641 3.434  0.7536583
+ M3 core+region / train 2032 3.888 2.962  0.8358077
+  M3 core+region / test  896 4.159 3.142  0.8021823
+ M4 interaction / train 2032 3.883 2.949  0.8362790
+  M4 interaction / test  896 4.163 3.142  0.8018366
+      M-stepAIC / train 2032 3.802 2.891  0.8430600
+       M-stepAIC / test  896 4.000 3.044  0.8170309
+     Tree rpart / train 2032 3.371 2.487  0.8765935
+      Tree rpart / test  896 3.854 2.769  0.8301424
+            GAM / train 2032 3.296 2.484  0.8820318
+             GAM / test  896 4.125 2.877  0.8054468
+
+Test RMSE lift vs intercept: 55.5%  (M3)
+GAM test RMSE : 4.125
+Tree test RMSE: 3.854
+
+5-fold country CV on the training countries (M3):
+ fold n_cty n_row  RMSE   MAE     R2
+    1    26   416 3.757 3.018 0.8074
+    2    26   416 4.672 3.490 0.7628
+    3    25   400 4.125 3.200 0.7962
+    4    25   400 3.471 2.650 0.8444
+    5    25   400 4.369 3.334 0.8406
+
+CV mean RMSE 4.079  (sd 0.477 )
+CV mean R2   0.81 
