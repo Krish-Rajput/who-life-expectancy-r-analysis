@@ -15,21 +15,6 @@ repository.
 
 ---
 
-## Push this to GitHub
-
-This folder is already a Git repo on `main`. Create an **empty** GitHub
-repository (no README, no license) and run:
-
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/who-life-expectancy-r-analysis.git
-git branch -M main
-git push -u origin main
-```
-
-Step-by-step, including the `gh` one-liner and common errors:
-**[PUSH.md](PUSH.md)**.
-
----
 
 ## What this project claims
 
